@@ -1,7 +1,7 @@
 {
   "app": "WorldStat Atlas",
-  "snapshot_built_at": "2026-10-19T03:44:00Z",
-  "run_id": "20261019T034348Z",
+  "snapshot_built_at": "2026-11-30T09:11:30Z",
+  "run_id": "20261130T090604Z",
   "datasets": [
     {
       "source_id": "un_wpp_2024",
@@ -320,20 +320,20 @@
           "next_update": "2027-09-30 12:00"
         },
         "cpi_headline": {
-          "last_updated": "2026-09-18 12:25",
-          "next_update": "2026-10-19 12:30"
+          "last_updated": "2026-11-19 13:09",
+          "next_update": "2026-12-18 13:00"
         },
         "cpi_state": {
-          "last_updated": "2026-09-18 12:25",
-          "next_update": "2026-10-19 12:30"
+          "last_updated": "2026-11-19 13:09",
+          "next_update": "2026-12-18 13:00"
         },
         "cpi_headline_inflation": {
-          "last_updated": "2026-09-18 12:25",
-          "next_update": "2026-10-19 12:30"
+          "last_updated": "2026-11-19 13:09",
+          "next_update": "2026-12-18 13:00"
         },
         "cpi_state_inflation": {
-          "last_updated": "2026-09-18 12:25",
-          "next_update": "2026-10-19 12:30"
+          "last_updated": "2026-11-19 13:09",
+          "next_update": "2026-12-18 13:00"
         },
         "crime_district": {
           "last_updated": "2024-10-16 12:00",
@@ -344,11 +344,11 @@
           "next_update": "2026-12-31 18:00"
         },
         "crops_district_area": {
-          "last_updated": "2023-12-31 12:00",
+          "last_updated": "2026-11-26 12:00",
           "next_update": "—"
         },
         "crops_district_production": {
-          "last_updated": "2023-12-31 12:00",
+          "last_updated": "2026-11-26 12:00",
           "next_update": "—"
         },
         "state_finance_revenue": {
